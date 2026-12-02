@@ -1,8 +1,8 @@
 {
   "name": "draw.io web app",
-  "version": "32.5.5",
-  "url": "https://github.com/jgraph/drawio/releases/download/v32.5.5/draw.war",
-  "sha256": "cde0ebd72da197da37d100353e226d5344b08f0fcf7e1b18d1e000a77f9c5f52",
+  "version": "32.7.10",
+  "url": "https://github.com/jgraph/drawio/releases/download/v32.7.10/draw.war",
+  "sha256": "104ca6c64479a0306b9e0d6c53df1e6f76de287758bd616b1cb0d2c29ae95ac3",
   "licence": "Apache-2.0",
   "source": "https://github.com/jgraph/drawio"
 }
